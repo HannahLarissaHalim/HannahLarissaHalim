@@ -1,8 +1,6 @@
-# Hannah Larissa Halim
 
-🌐 https://your-portfolio.com
 
-```console
+```bash
 hannah@github:~$ ls programming_languages
 ```
 
@@ -10,7 +8,7 @@ hannah@github:~$ ls programming_languages
   <img src="https://skillicons.dev/icons?i=js,ts,java,python,php,dart,cpp" />
 </p>
 
-```console
+```bash
 hannah@github:~$ ls tech_stack
 ```
 
@@ -18,7 +16,7 @@ hannah@github:~$ ls tech_stack
   <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,react,nextjs,bootstrap,flutter" />
 </p>
 
-```console
+```bash
 hannah@github:~$ ls databases
 ```
 
